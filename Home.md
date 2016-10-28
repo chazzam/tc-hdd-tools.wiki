@@ -6,6 +6,7 @@ This is the first public release of the hdd-tools image. This image has scripts 
  * Runs 'fsck -yf' by default when booting the hdd-utilities option. This equates to running 'fsck-all yes short'
  - Also supports running 'fsck -fcck' by running the 'fsck-all' script with no arguments.
  - **NOTE:** As always, there is a chance of data being destroyed or lost by running fsck, please take adequate backups.
+ - If you have to use this script (run fsck) to get your system to boot again, it is recommended to take backups as soon as possible and reinstall the system at the earliest convenient maintenance window.
  
 - Running S.M.A.R.T. tests on hard drives, using smartmontools.
  - This is handled by the 'smart-all' script
